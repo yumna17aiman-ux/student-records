@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f5fa;
+    color: #243247;
+}
+
+header {
+    background: #2457a6;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.form-card, .table-card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+h2 {
+    color: #2457a6;
+}
+
+form {
+    display: grid;
+    gap: 12px;
+}
+
+input {
+    padding: 13px;
+    border: 1px solid #ccd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    background: #2457a6;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #173d7a;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #e1e7ef;
+    text-align: left;
+}
+
+th {
+    background: #edf3fc;
+}
+
+@media (max-width: 550px) {
+    .table-card {
+        overflow-x: auto;
+    }
+}
